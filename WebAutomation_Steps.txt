@@ -1,0 +1,20 @@
+Web Form Automation: Flow Steps
+
+1.  Launch Excel and open data/sample_data.xlsx. Store the instance in ExcelInstance.
+2.  Read from Excel worksheet. Store all values in ExcelData.
+3.  Set variable ROWINDEX = 2.
+4.  Launch new Microsoft Edge. Go to https://example.com/form.
+5.  Wait 5 seconds.
+6.  For each CurrentItem in ExcelData:
+    a. Set variable account = CurrentItem[0].
+    b. Set variable comment = CurrentItem[1].
+    c. Populate text field on web page: Account input = account.
+    d. Press button on web page: Search.
+    e. Wait 3 seconds.
+    f. Select dropdown or option values as needed.
+    g. Populate text area on web page: Comment = comment.
+    h. Press button on web page: Submit.
+    i. Wait 3 seconds.
+    j. Increase variable ROWINDEX by 1.
+7.  Close Microsoft Edge.
+8.  Close Excel.
